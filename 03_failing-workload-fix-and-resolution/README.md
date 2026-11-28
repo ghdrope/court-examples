@@ -28,7 +28,7 @@ Validate that Court:
 
 ---
 
-## Step 0 - Update reposiroy annotation
+## Step 0 - Update repository annotation
 
 Before applying the manifest, update:
 
@@ -177,10 +177,10 @@ kubectl delete pod api-worker
 
 ---
 
-## Watch just happened
+## What just happened
 
 - Officer detected the failure and created an `IncidentReport`
 - Court created a `Suit` and opened a GitHub issue
 - You applied a fix
 - The workload recovered
-- Court reconciled the state and close the issue
+- Court reconciled the state and closed the issue

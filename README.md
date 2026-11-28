@@ -32,7 +32,7 @@ When contributing, create a new directory for the example and include clear inst
     ```bash
     kubectl create secret generic vcs-tokens \
       --from-literal=GITHUB_TOKEN=<github_pat_...> \
-    -n court
+      -n court
     ```
 
 3. Install Court via Helm

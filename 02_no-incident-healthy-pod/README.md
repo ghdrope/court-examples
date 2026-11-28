@@ -32,7 +32,7 @@ court.dev/repository: https://github.com/ghdrope/court-examples
 Replace with your own fork:
 
 ```yaml
-court.dev/repository: https://github.com/ghdrope/court-examples
+court.dev/repository: https://github.com/<your-username>/court-examples
 ```
 
 ---
@@ -88,7 +88,7 @@ SELECT * FROM suits;
 
 ---
 
-## Step 4 - Verify no issues was created
+## Step 4 - Verify no issue was created
 
 Go to your fork of the repository and check:
 
@@ -122,4 +122,4 @@ kubectl delete pod hello-world
 - No failure signals were detected
 - Officer did not create an `IncidentReport`
 - Court did not create a `Suit`
-- No issues was generated
+- No issue was generated
